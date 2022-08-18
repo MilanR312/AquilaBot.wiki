@@ -1,1 +1,3 @@
+# Bot
 [home](home)
+## Functions
