@@ -1,3 +1,3 @@
 # Bot
-[home](home)
+[home](home)   
 [commands](commands)
