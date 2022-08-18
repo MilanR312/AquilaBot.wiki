@@ -1,4 +1,3 @@
 # Bot
 [home](home)
-## Command
-[poll](poll)
+[commands](commands)
